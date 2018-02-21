@@ -1,2 +1,2 @@
-# It is thw wiki test page
+# It is the wiki test page
 
